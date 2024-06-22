@@ -1,1 +1,0 @@
-El joc que hi ha en aquest repositori és un joc de cartes dissenyat amb Phaser 3.0 i Javascript. Té dos modes de joc, un que consisteix a fer una partida i acabar-la al moment i l'altre més extens que és un mode infinit on s'anirà fent punts fins que el comptador arribi a 0.
