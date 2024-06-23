@@ -13,3 +13,5 @@ Per a aquesta implementació cal destacar que els dos modes de joc són quasi pa
 iv. Conclusions i problemes trobats:
 
 Els problemes principals han sigut guardar i carregar partida, a causa dels dos modes de joc caldria fer una altra sessionStorage o implementar una nova base de dades. Treballar amb Phaser 3.0 és complicat, la documentació del mateix hauria de ser prou, això no obstant, moltes funcions depenen d'altres llibreries o tenir el Phaser configurat en servidor i molts altres problemes que ha causat.
+És possible que quan es vulgui jugar al mode de joc 2 no carregui. Cal aplicar les opcions per defecte al menú abans de jugar la partida si això arriba a passar.
+
